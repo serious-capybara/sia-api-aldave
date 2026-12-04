@@ -1,0 +1,12 @@
+# SIA-API-ALDAVE 
+- This is a school activity to learn more about the basic of the node js.
+
+## Timeline
+### December 1, 2026
+- We created supabase
+- After the supabse we installed the necessary dependenccies needed for this project.
+- Next we created the server.js and created a 'route' to check if the server is realy is running.
+
+### December 4, 2026
+- Added a an sql command
+- Created the README.md
