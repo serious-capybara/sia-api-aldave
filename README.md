@@ -10,3 +10,6 @@
 ### December 4, 2026
 - Added a an sql command
 - Created the README.md
+
+### December 8, 2026
+- Added supabaseClient and validateCreateOrder
