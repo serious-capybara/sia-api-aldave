@@ -13,3 +13,7 @@
 
 ### December 8, 2026
 - Added supabaseClient and validateCreateOrder
+
+### December 11, 2026
+- Completed the code of the validateCreateOrder
+- Added new file named itemRepository

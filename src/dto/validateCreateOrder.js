@@ -1,4 +1,4 @@
-// 3. Aldave order_items Table
+// 3. Aldave
 
 function validateCreateOrder(payload) {
     const errors = []
@@ -22,4 +22,11 @@ function validateCreateOrder(payload) {
             }
         });
     }
+
+    return { //used to return true and false which result be used later on (e.g. display)
+        isValid: errors.length === 0,
+        errors,
+    };
 }
+
+module.exports = { validateCreateOrder }; //exported to be reused.
