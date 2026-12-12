@@ -17,3 +17,6 @@
 ### December 11, 2026
 - Completed the code of the validateCreateOrder
 - Added new file named itemRepository
+
+### December 12, 2026
+- Added the orderRepository & createOrderVaidation (assignment!)

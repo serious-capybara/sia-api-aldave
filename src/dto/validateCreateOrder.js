@@ -8,7 +8,7 @@ function validateCreateOrder(payload) {
     }
 
     if (!Array.isArray(payload.items) || payload.items.length === 0) {
-        errorrs.push("At least one item is required");
+        errors.push("At least one item is required");
     }
 
     if (!Array.isArray(payload.items)) {
