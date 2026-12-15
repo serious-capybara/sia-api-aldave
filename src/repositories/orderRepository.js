@@ -1,6 +1,6 @@
 // Aldave, Resty S.
 
-const supabase = require("../config/supbaseClient.js");
+const supabase = require("../config/supabaseClient.js");
 
 async function getAllOrders() {
     const {data, error} = await supabase
