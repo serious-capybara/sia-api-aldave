@@ -14,7 +14,7 @@ app.use(express());
 app.get('/api/health', (re, res) => {
     res.status(200).json({
         status: "OK",
-        message: "SIA Aladve Middleware Operational",
+        message: "SIA Aldave Middleware Operational",
         timestamp: new Date().toISOString(),
     });
 });
