@@ -20,3 +20,6 @@
 
 ### December 12, 2026
 - Added the orderRepository & createOrderVaidation (assignment!)
+
+### December 16, 2026
+- Added a new file itemService and itemController
