@@ -8,6 +8,8 @@ const app = express();
 
 const PORT = process.env.PORT || 3000; //this reads the .env but if this failed it will uses the other option or fallback hardcoded 3000 PORT.
 
+const itemRoutes = require("./src/routes/itemRoutes");
+
 app.use(cors());
 app.use(express());
 
@@ -18,6 +20,9 @@ app.get('/api/health', (re, res) => {
         timestamp: new Date().toISOString(),
     });
 });
+
+app.use("/api/items", itemRoutes);
+
 
 app.listen(PORT, ()=>
     console.log(`Aldave's Server running in Port ${PORT}`),

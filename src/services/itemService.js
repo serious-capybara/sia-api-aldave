@@ -1,3 +1,4 @@
+
 const itemRepository = require('../repositories/itemRepository');
 
 async function fetchAllItem() {
@@ -12,8 +13,9 @@ async function fetchItemById(itemId) {
         error.statusCode = 404;
         throw error;
 
-        return item;
     }
+
+    return item;
 }
 
 module.exports = {fetchAllItem, fetchItemById};

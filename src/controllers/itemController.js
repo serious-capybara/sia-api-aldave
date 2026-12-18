@@ -1,4 +1,4 @@
-const itemServicefrom = require ('../services/itemService');
+const itemService = require ('../services/itemService');
 
 async function getAllItems(req, res) {
     try{

@@ -23,3 +23,6 @@
 
 ### December 16, 2026
 - Added a new file itemService and itemController
+
+### December 18,2026
+- added routes and added the routes to the server.js
